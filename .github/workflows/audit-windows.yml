@@ -25,6 +25,11 @@ jobs:
         run: |
           ./scripts/audit-windows.ps1
 
+      - name: Audit OpenGL support
+        shell: pwsh
+        run: |
+          ./scripts/audit-opengl.ps1
+
       - name: Upload audit report
         uses: actions/upload-artifact@v4
         with:
